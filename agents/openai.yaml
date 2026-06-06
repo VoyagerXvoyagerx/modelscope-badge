@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "ModelScope Badge"
+  short_description: "Suggest ModelScope badge styles."
+  default_prompt: "Use $modelscope-badge to show available ModelScope badge styles and recommend one for my README."
